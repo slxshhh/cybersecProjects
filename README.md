@@ -905,7 +905,7 @@ To run a tool:
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/gianlucca/cybersecProjects.git
+   git clone https://github.com/slxshhh/cybersecProjects.git
    ```
 
 2. Navigate to the repository directory:
