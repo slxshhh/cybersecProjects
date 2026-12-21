@@ -1,3 +1,7 @@
+<p align="right">
+    <a href="./README.md">🇺🇸 English</a> | <strong>🇧🇷 Português</strong>
+</p>
+
 # 📡 Intrusion Detection System (IDS)
 
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
