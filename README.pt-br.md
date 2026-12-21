@@ -1,3 +1,7 @@
+ <p align="right">
+    <a href="./README.md">🇺🇸 English</a> | <strong>🇧🇷 Português</strong>
+  </p>
+
 <img width="2048" height="768" alt="image" src="https://github.com/user-attachments/assets/9c095dfe-91bb-4d13-a556-b2190f07ef93" />
 
 # 🛡️ Cybersecurity Projects
@@ -888,7 +892,7 @@ Para executar uma ferramenta:
 1. Clone o repositório:
 
    ```bash
-   git clone https://github.com/gianlucca/cybersecProjects.git
+   git clone https://github.com/slxshhh/cybersecProjects.git
    ```
 
 2. Acesse o diretório do projeto desejado:
