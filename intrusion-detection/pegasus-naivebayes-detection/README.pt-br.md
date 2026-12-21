@@ -1,3 +1,7 @@
+<p align="right">
+    <a href="./README.md">🇺🇸 English</a> | <strong>🇧🇷 Português</strong>
+  </p>
+
 # Detecção de Telemetria do Spyware Pegasus usando Categorical Naive Bayes
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python)
